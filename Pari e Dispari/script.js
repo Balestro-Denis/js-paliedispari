@@ -15,3 +15,15 @@ function pariOdispari(numero) {
     return "dispari";
   }
 }
+//Numero random del computer:
+const numeroComputer = numeroRandom();
+//Sommiamo i due numeri:
+const somma = numeroUtente + numeroComputer;
+//Verifichiamo con la funzione se la somma dei numeri è pari o dispari:
+function risultato() {
+  if (somma % 2) {
+    return "pari";
+  } else {
+    return "dispari";
+  }
+}
