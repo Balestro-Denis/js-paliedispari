@@ -27,3 +27,13 @@ function risultato() {
     return "dispari";
   }
 }
+//Dichiaro chi ha vinto tra Utente e Computer:
+console.log("Numero utente:", numeroUtente);
+console.log("Numero computer:", numeroComputer);
+console.log("Somma:", somma);
+
+if (risultato === sceltaUtente) {
+  console.log("Hai vinto!Complimenti!");
+} else {
+  console.log("Ha vinto il computer!Mi dispiace :( !");
+}
